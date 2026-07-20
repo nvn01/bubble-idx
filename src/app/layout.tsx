@@ -9,7 +9,7 @@ const darkerGrotesque = Darker_Grotesque({
     variable: "--font-logo"
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://bubblesidx.repixel1.com";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://bubblesidx.app-pixel.com";
 const SITE_NAME = "Bubbles IDX";
 const SITE_DESCRIPTION =
     "Indonesian stock market visualization with interactive bubbles. Track IDX stocks, indices, price changes, and market trends at a glance.";
@@ -125,7 +125,7 @@ const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: SITE_NAME,
-    alternateName: ["BubblesIDX", "Bubbles IDX Stock", "bubblesidx.repixel1.com"],
+    alternateName: ["BubblesIDX", "Bubbles IDX Stock", "bubblesidx.app-pixel.com"],
     url: `${SITE_URL}/`,
 };
 
